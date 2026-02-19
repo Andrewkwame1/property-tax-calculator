@@ -41,7 +41,6 @@ In many jurisdictions, the property tax is not applied to the full market value 
 | :---: | :---: |
 | ![Main Screen](screenshots/main_screen.png) | ![Results Screen](screenshots/results_screen.png) |
 
-> **Note**: To display your own screenshots, create a folder named `screenshots` in the root directory and name your images `main_screen.png` and `results_screen.png`.
 
 ## 🧮 Calculation Logic
 
