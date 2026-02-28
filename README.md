@@ -83,7 +83,7 @@ PropertyTaxCalculator/
 ### Installation Steps
 1.  **Clone the Repository**
     ```bash
-    git clone https://github.com/yourusername/PropertyTaxCalculator.git
+    git clone https://github.com/Andrewkwame1/PropertyTaxCalculator.git
     ```
 2.  **Import to Android Studio**
     - Launch Android Studio and select `Open`.

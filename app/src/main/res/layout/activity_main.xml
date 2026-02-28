@@ -2,20 +2,20 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#F5F5F5"
     android:orientation="vertical"
-    android:padding="24dp"
-    android:background="#F5F5F5">
+    android:padding="24dp">
 
     <!-- Title -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Property Tax Calculator"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:textColor="#1976D2"
+        android:layout_marginBottom="32dp"
         android:gravity="center"
-        android:layout_marginBottom="32dp"/>
+        android:text="Property Tax Calculator"
+        android:textColor="#1976D2"
+        android:textSize="28sp"
+        android:textStyle="bold" />
 
     <!-- Input Section -->
     <com.google.android.material.card.MaterialCardView
@@ -55,11 +55,11 @@
         android:id="@+id/buttonCalculate"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Calculate Tax"
-        android:textSize="18sp"
-        android:padding="16dp"
         android:layout_marginBottom="24dp"
-        android:backgroundTint="#1976D2"/>
+        android:backgroundTint="#1976D2"
+        android:padding="16dp"
+        android:text="Calculate Tax"
+        android:textSize="18sp" />
 
     <!-- Results Section -->
     <com.google.android.material.card.MaterialCardView
@@ -75,35 +75,35 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
                 android:text="Results"
-                android:textSize="20sp"
-                android:textStyle="bold"
                 android:textColor="#424242"
-                android:layout_marginBottom="16dp"/>
+                android:textSize="20sp"
+                android:textStyle="bold" />
 
             <!-- Assessment Value Row -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="12dp">
+                android:layout_marginBottom="12dp"
+                android:orientation="horizontal">
 
                 <TextView
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Assessment Value:"
-                    android:textSize="16sp"
-                    android:textColor="#616161"/>
+                    android:textColor="#616161"
+                    android:textSize="16sp" />
 
                 <TextView
                     android:id="@+id/textViewAssessmentValue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="$0.00"
+                    android:textColor="#2E7D32"
                     android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#2E7D32"/>
+                    android:textStyle="bold" />
             </LinearLayout>
 
             <!-- Property Tax Row -->
@@ -117,17 +117,17 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="Property Tax:"
-                    android:textSize="16sp"
-                    android:textColor="#616161"/>
+                    android:textColor="#616161"
+                    android:textSize="16sp" />
 
                 <TextView
                     android:id="@+id/textViewPropertyTax"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="$0.00"
+                    android:textColor="#2E7D32"
                     android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#2E7D32"/>
+                    android:textStyle="bold" />
             </LinearLayout>
 
         </LinearLayout>
@@ -137,10 +137,10 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Assessment is 60% of actual value\nTax rate: $0.64 per $100 of assessment"
-        android:textSize="12sp"
-        android:textColor="#757575"
+        android:layout_marginTop="24dp"
         android:gravity="center"
-        android:layout_marginTop="24dp"/>
+        android:text="Assessment is 60% of actual value\nTax rate: $0.64 per $100 of assessment"
+        android:textColor="#757575"
+        android:textSize="12sp" />
 
 </LinearLayout>
